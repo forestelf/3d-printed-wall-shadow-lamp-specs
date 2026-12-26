@@ -1,0 +1,96 @@
+{
+  "spec_version": "v7.x",
+  "updated_at": "2026-12-26",
+  "license": "MIT",
+  "source_url": "https://shadowlampmaker.com/tolerance-test",
+  "estimated_print_time_minutes": 15,
+  "included_meshes_per_coupon": [
+    {
+      "object_id": "1",
+      "name": "08_fit_test_coupon",
+      "vertices": 449,
+      "triangles": 910,
+      "purpose": "3-tier 2.02/2.06/2.10 mm wall-foot slots, in-plane XY leaf-spring snap slot, 3-rib Ø10.14 mm PMMA tube bore, and Ø4.40 mm USB cord pass gauge"
+    },
+    {
+      "object_id": "2",
+      "name": "08b_fit_test_wall_strip",
+      "vertices": 16,
+      "triangles": 28,
+      "purpose": "1.80 mm relief-wall foot test strip with snap detent pocket"
+    }
+  ],
+  "full_kit_only_gauge_note": "08c_petg_wire_test (0.56 / 0.70 / 0.80 mm PETG wire grooves) ships inside full generated lamp ZIP kits and is not embedded in the 15-minute 00_FIT_TEST_COUPON.3mf plate.",
+  "coupons": [
+    {
+      "path": "coupons/00_FIT_TEST_COUPON_bed180mm.3mf",
+      "bed_mm": 180,
+      "compatible_printers": ["Bambu Lab A1 mini", "Prusa MINI+"],
+      "bytes": 9910,
+      "sha256": "6daf408ef719c6fb70e17dcb89b5b8e8a46bd8d15f35e2f73c4e0c8179ff18a6",
+      "plate_center_mm": [90.0, 90.0],
+      "bbox_mm": {
+        "x": [33.5, 146.5],
+        "y": [76.0, 104.0],
+        "z": [0.0, 6.5]
+      }
+    },
+    {
+      "path": "coupons/00_FIT_TEST_COUPON_bed220mm.3mf",
+      "bed_mm": 220,
+      "compatible_printers": ["Prusa MK4S", "Prusa Core One", "Creality Ender-3 V3", "Elegoo Neptune"],
+      "bytes": 9932,
+      "sha256": "57b448ab37b9e2e70d00032ec7bc5c5f4814c48f98f7aa04f4f9789278e33d1f",
+      "plate_center_mm": [110.0, 110.0],
+      "bbox_mm": {
+        "x": [53.5, 166.5],
+        "y": [96.0, 124.0],
+        "z": [0.0, 6.5]
+      }
+    },
+    {
+      "path": "coupons/00_FIT_TEST_COUPON_bed256mm.3mf",
+      "bed_mm": 256,
+      "compatible_printers": ["Bambu Lab P1S", "Bambu Lab X1C", "Bambu Lab A1", "Creality K1C / K2"],
+      "bytes": 9927,
+      "sha256": "94f062d7c18f866e1fb5ada5ddad62df5553658e9d13db7080f8bd164b829475",
+      "plate_center_mm": [128.0, 128.0],
+      "bbox_mm": {
+        "x": [71.5, 184.5],
+        "y": [114.0, 142.0],
+        "z": [0.0, 6.5]
+      }
+    }
+  ],
+  "caliper_checkpoints": [
+    {
+      "feature": "Wall foot slots (08b into 08)",
+      "nominal_cad_mm": [2.02, 2.06, 2.1],
+      "mating_wall_thickness_mm": 1.8,
+      "pass_criteria": "08b strip slides cleanly without bowing; nominal 2.10 mm snap slot clicks cleanly",
+      "if_too_tight": "Raise Elephant Foot Compensation to 0.15-0.20 mm or set XY contour compensation -0.05 mm",
+      "if_too_loose": "Check filament flow ratio (0.98-1.00)"
+    },
+    {
+      "feature": "In-plane XY leaf-spring snap",
+      "peak_flex_strain_pct": 0.73,
+      "pass_criteria": "Clicks cleanly over detent without whitening or Z-layer splitting",
+      "if_too_tight": "Use dry matte PLA at 0.20 mm layer height with 3 walls",
+      "if_too_loose": "Set wall order to Inner/Outer and keep Z-seam off the detent"
+    },
+    {
+      "feature": "3-rib PMMA tube socket",
+      "nominal_cad_bore_mm": 10.14,
+      "tube_od_pass_range_mm": [9.85, 10.1],
+      "pass_criteria": "Clear Ø10.0 x 8.0 x 74.0 mm PMMA tube seats snug by hand without cracking",
+      "if_too_tight": "Reject tubes over 10.15 mm OD or set XY hole compensation +0.05 mm",
+      "if_too_loose": "Wrap one thin layer of clear tape around the lower tube base"
+    },
+    {
+      "feature": "USB cord arch pass gauge",
+      "nominal_cad_bore_mm": 4.4,
+      "max_usb_cord_od_mm": 3.8,
+      "pass_criteria": "Standard 2-core 5V USB power cord (<= 3.8 mm OD) slides freely through Ø4.40 mm bore"
+    }
+  ]
+}

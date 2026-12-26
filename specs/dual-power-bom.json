@@ -1,0 +1,115 @@
+{
+  "spec_version": "v7.x",
+  "updated_at": "2026-12-26",
+  "source_url": "https://shadowlampmaker.com/bom",
+  "comparison_url": "https://shadowlampmaker.com/usb-vs-battery-shadow-lamps",
+  "shared_chassis_compatibility": ["Square 100 (4 walls)", "Round Ø133 (8 walls)"],
+  "estimated_hardware_cost_usd_range": [5, 8],
+  "mutual_exclusion_safety_rule": "Never connect 5V USB power while 3xAAA batteries are installed. Treat 5V USB Wired and Cordless 3xAAA as strictly mutually exclusive power inputs.",
+  "power_modes": [
+    {
+      "id": "usb_5v_wired",
+      "label": "5V USB Wired (smart-plug ready)",
+      "supply_voltage_nominal_v": 5.0,
+      "supply_voltage_peak_v": 5.0,
+      "led_vf_nominal_v": 3.1,
+      "series_resistor_ohm": 33,
+      "resistor_rating_w": 0.5,
+      "est_led_current_nominal_ma": 58,
+      "est_led_current_peak_ma": 58,
+      "est_led_power_peak_w": 0.18,
+      "est_resistor_power_peak_w": 0.11,
+      "rear_cover_part": "03b_usb_cord_door",
+      "smart_plug_ready": true
+    },
+    {
+      "id": "cordless_3xaaa_nimh",
+      "label": "Cordless 3xAAA NiMH Rechargeable (Safe baseline)",
+      "supply_voltage_nominal_v": 3.6,
+      "supply_voltage_peak_v": 4.35,
+      "led_vf_nominal_v": 3.0,
+      "series_resistor_ohm": 22,
+      "resistor_rating_w": 0.5,
+      "est_led_current_nominal_ma": 27,
+      "est_led_current_peak_ma": 61,
+      "est_led_power_peak_w": 0.19,
+      "est_resistor_power_peak_w": 0.08,
+      "rear_cover_part": "03_battery_door",
+      "smart_plug_ready": false,
+      "safety_note": "Freshly charged 3xAAA NiMH cells reach 3 x 1.45 V = 4.35 V; 22 Ohm prevents >130 mA fresh-charge surges."
+    },
+    {
+      "id": "cordless_3xaaa_alkaline",
+      "label": "Cordless 3xAAA Alkaline",
+      "supply_voltage_nominal_v": 4.5,
+      "supply_voltage_peak_v": 4.5,
+      "led_vf_nominal_v": 3.1,
+      "series_resistor_ohm": 22,
+      "resistor_rating_w": 0.5,
+      "est_led_current_nominal_ma": 64,
+      "est_led_current_peak_ma": 64,
+      "est_led_power_peak_w": 0.2,
+      "est_resistor_power_peak_w": 0.09,
+      "rear_cover_part": "03_battery_door",
+      "smart_plug_ready": false
+    }
+  ],
+  "bom_items": [
+    {
+      "item": 1,
+      "component": "Clear PMMA acrylic tube",
+      "specification": "OD 10.0 mm x ID 8.0 mm (1.0 mm wall) x Length 74.0 mm, clear flat-cut ends",
+      "qty_per_lamp": 1,
+      "caliper_redline": "OD 9.85-10.10 mm, ID >= 7.90 mm, clear non-frosted finish, zero cracks"
+    },
+    {
+      "item": 2,
+      "component": "5 mm short-body 0.5W straw-hat LED",
+      "specification": "5 mm water-clear short straw-hat, 0.5W (100-150 mA rated), 2700K-3000K warm white, Vf ~3.0-3.2V, 120-deg wide angle",
+      "qty_per_lamp": 1,
+      "caliper_redline": "Flange OD < 5.95 mm to seat flat inside 06_led_plug cradle"
+    },
+    {
+      "item": 3,
+      "component": "1/2W (0.5W) axial metal film resistor",
+      "specification": "33 Ohm (5V USB wired) OR 22 Ohm (3xAAA NiMH & alkaline safe baseline), 1% tolerance",
+      "qty_per_lamp": 1,
+      "caliper_redline": "Body OD <= 3.5 mm, body length <= 9.5 mm"
+    },
+    {
+      "item": 4,
+      "component": "34AWG magnet wire (tube) + 28AWG silicone wire (chassis)",
+      "specification": "34AWG QA-1 polyurethane enameled copper (Ø0.15 mm, inside PMMA tube only) + flexible 28AWG silicone wire inside chassis",
+      "qty_per_lamp": "~20 cm each",
+      "caliper_redline": "34AWG enamel OD <= 0.18 mm for Part 06 groove; 28AWG jacket OD <= 1.2 mm"
+    },
+    {
+      "item": 5,
+      "component": "Dual-Power supply (pick ONE; never connect both)",
+      "specification": "5V USB Wired: 2-core 5V USB cord (OD <= 3.8 mm) + certified 5V adapter / smart plug (with 03b_usb_cord_door); OR Cordless 3xAAA: fixed open 3xAAA holder (<= 53.0 x 37.5 x 13.5 mm, e.g. Hammond BH3AAAW or DFRobot FIT0626) + 3x AAA NiMH or alkaline (with 03_battery_door)",
+      "qty_per_lamp": 1,
+      "caliper_redline": "Open 3xAAA holder <= 53.0 x 37.5 x 13.5 mm; USB cord jacket OD <= 3.8 mm"
+    },
+    {
+      "item": 6,
+      "component": "SS12D00G3 right-edge slide switch",
+      "specification": "3-pin 2-position side-actuated mini slide switch, body 8.6 x 4.3 x 3.8 mm, 3 mm handle",
+      "qty_per_lamp": 1,
+      "caliper_redline": "Body width <= 4.6 mm, thickness <= 4.0 mm; locks with 01b_switch_baffle_cap (zero glue)"
+    },
+    {
+      "item": 7,
+      "component": "Fasteners & pan-head wall screws (52 mm bracket)",
+      "specification": "4x M3x10 pan-head self-tapping (pod deck), 4x M2x6 countersunk self-tapping (01 rim to 02 pod; zero door screws), 2x M4 pan-head/washer-head wall screws + anchors",
+      "qty_per_lamp": "1 set",
+      "caliper_redline": "Wall screw pan-head OD <= 8.6 mm, head height <= 2.5 mm (52.0 mm spacing; never use 90-deg countersunk screws on PLA bracket)"
+    },
+    {
+      "item": 8,
+      "component": "Basic assembly consumables",
+      "specification": "1 mm clear heat-shrink tubing + double-sided foam/VHB pad (for open 3xAAA holder)",
+      "qty_per_lamp": "1 set",
+      "caliper_redline": "Insulate both LED solder joints independently inside 07_glare_cap; never permanently glue both ends of the PMMA tube"
+    }
+  ]
+}

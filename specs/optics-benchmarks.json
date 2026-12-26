@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "spec_version": "v7.x",
+  "updated_at": "2026-12-26",
+  "source_url": "https://shadowlampmaker.com/optics-calculator",
+  "geometry_constants_mm": {
+    "z_emit": 88.5,
+    "z_mid_wall": 42.0,
+    "z_outer_edge": 75.55,
+    "projection_span": 640.0,
+    "core_pod_xy": 73.6,
+    "core_pod_height": 21.0,
+    "stepped_outer_rim_height": 6.5,
+    "relief_wall_thickness": 1.8,
+    "min_optical_hole": 0.9,
+    "min_detail_rib": 1.2,
+    "auto_bridge_width": 1.8,
+    "wall_bracket_hole_spacing": 52.0
+  },
+  "formulas": {
+    "penumbra_blur_mm": "L_die * z / (z_emit - z)",
+    "rim_blind_shadow_mm": "R_box * z_rim / (z_emit - z_rim)"
+  },
+  "emitters": [
+    {
+      "id": "5mm_straw_hat_led",
+      "name": "5 mm 0.5W Short-Body Straw-Hat LED (ShadowLampMaker v7.x baseline)",
+      "effective_diameter_mm": 2.2,
+      "mid_wall_penumbra_mm": 2.0,
+      "outer_edge_penumbra_mm": 12.8,
+      "wall_result": "Crisp silhouette across 640 mm darkroom wall span (~5 lux optimal)"
+    },
+    {
+      "id": "8mm_mini_cob_led",
+      "name": "8 mm Mini COB LED Emitter",
+      "effective_diameter_mm": 8.0,
+      "mid_wall_penumbra_mm": 7.2,
+      "outer_edge_penumbra_mm": 46.7,
+      "wall_result": "Soft edges; thin filigree bridges wash out"
+    },
+    {
+      "id": "bambu_led_lamp_kit_001",
+      "name": "Bambu LED Lamp Kit 001 (Diffused Puck)",
+      "effective_diameter_mm": 38.0,
+      "mid_wall_penumbra_mm": 34.3,
+      "outer_edge_penumbra_mm": 221.7,
+      "wall_result": "Diffuse ambient glow; fine wall silhouette unreadable"
+    }
+  ],
+  "housings": [
+    {
+      "id": "square_100",
+      "name": "ShadowLampMaker Square 100 (4 walls)",
+      "shape": "square",
+      "wall_count": 4,
+      "outer_span_mm": 100.0,
+      "outer_radius_mm": 50.0,
+      "rim_height_mm": 6.5,
+      "blind_shadow_mm": 3.96,
+      "center_dark_zone_mm": 107.9,
+      "reduction_vs_conventional_pct": 77,
+      "est_pla_grams_range": [72, 79],
+      "monochrome_plates_by_bed_mm": {
+        "256": 2,
+        "220": 3,
+        "180": 6
+      }
+    },
+    {
+      "id": "round_133",
+      "name": "ShadowLampMaker Round Ø133 (8 walls)",
+      "shape": "circle",
+      "wall_count": 8,
+      "outer_span_mm": 133.0,
+      "outer_radius_mm": 66.5,
+      "rim_height_mm": 6.5,
+      "blind_shadow_mm": 5.27,
+      "center_dark_zone_mm": 143.5,
+      "est_pla_grams_range": [82, 96],
+      "monochrome_plates_by_bed_mm": {
+        "256": 2,
+        "220": 3,
+        "180": 5
+      }
+    },
+    {
+      "id": "conventional_flat_battery_box",
+      "name": "Conventional Flat-Top Battery Box (Baseline)",
+      "shape": "square",
+      "wall_count": 4,
+      "outer_span_mm": 100.0,
+      "outer_radius_mm": 50.0,
+      "rim_height_mm": 22.4,
+      "blind_shadow_mm": 16.94,
+      "center_dark_zone_mm": 133.9
+    }
+  ],
+  "fdm_print_profile": {
+    "nozzle_mm": 0.4,
+    "layer_height_mm": 0.2,
+    "wall_loops": 3,
+    "infill_pct": 15,
+    "infill_pattern": "Gyroid or Grid",
+    "supports_required": false,
+    "verified_overhang_mm2": 0.0,
+    "relief_wall_brim_mm": 5.0,
+    "housing_material": "Matte Black PLA",
+    "led_head_parts_material": "Dark / Black PETG (Parts 06 and 07, ~4 g)",
+    "floor_inlay_swap_z_mm": 0.6
+  },
+  "optical_scope_note": "Point-source ~0.18-0.20 W evening and darkroom ambiance (~5 lux optimal); bright daytime rooms naturally wash out wall projections."
+}

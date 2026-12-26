@@ -1,0 +1,19 @@
+{
+  "name": "3d-printed-wall-shadow-lamp-specs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Open MIT 3D-printed wall shadow lamp specifications: 15-minute 3MF tolerance test coupons (180/220/256 mm), point-source LED penumbra optics, and Dual-Power 5V USB / 3xAAA hardware BOM.",
+  "homepage": "https://shadowlampmaker.com",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/forestelf/3d-printed-wall-shadow-lamp-specs.git"
+  },
+  "scripts": {
+    "validate": "node scripts/validate-specs.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

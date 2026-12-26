@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you reference these 3D-printed wall shadow lamp tolerance coupons, point-source optics equations, or Dual-Power hardware BOM specifications, please cite this repository as below."
+title: "3D-Printed Wall Shadow Lamp Specifications: Tolerance Coupons, Point-Source Optics & Dual-Power BOM"
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/forestelf/3d-printed-wall-shadow-lamp-specs"
+url: "https://shadowlampmaker.com"
+authors:
+  - family-names: "Zhao"
+    given-names: "Richard"
+    affiliation: "ShadowLampMaker.com"
+keywords:
+  - 3d-printed-shadow-lamp
+  - wall-shadow-lamp
+  - shadow-lamp-stl
+  - shadow-lamp-3mf
+  - tolerance-test
+  - point-source-optics
+  - bambu-lab-led-lamp-kit-001
+  - dual-power-hardware-bom
+  - fdm-3d-printing
