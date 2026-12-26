@@ -10,7 +10,7 @@ Open-source (**MIT**) calibration `.3mf` plates, machine-readable JSON datasets,
 - **One-core, two-shell stepped rim geometry** (`Square 100`: `3.96 mm/side` blind rim, `-77%` vs `22.4 mm` flat battery boxes; `Round Ø133`: `5.27 mm` pure circular ring; `0.00 mm²` overhang support-free `1.80 mm` flat relief walls).
 - **Dual-Power hardware BOM & safe resistor baseline**: **Dual-Power: 5V USB Wired (smart-plug ready, `33 Ω` 1/2W) or Cordless 3×AAA (rechargeable NiMH / alkaline, `22 Ω` 1/2W safe baseline)** sharing one central power pod.
 
-All optics equations, Ohm's Law power bounds, 3MF mesh geometry & SHA-256 checksums, and spec hygiene gates are continuously verified by a zero-dependency Node.js validator (`npm run validate`).
+All optics equations, Ohm's Law power bounds, 3MF ZIP/XML structure, vertex/triangle counts, plate bounding boxes, SHA-256 checksums, and spec hygiene gates are continuously verified by a zero-dependency Node.js validator (`npm run validate`).
 
 ---
 
@@ -61,7 +61,7 @@ Each coupon includes `08_fit_test_coupon` (449 vertices / 910 triangles) and `08
 
 ## Interactive Browser Studio & Engineering Guides (Free, Zero Signup)
 
-- **[Custom Wall Shadow Lamp Generator](https://shadowlampmaker.com/)**: Live browser CAD workbench (`manifold-3d` WebAssembly) with 41 frameless templates, PNG/JPG silhouette upload, and darkroom preview (`Physically-Based Optical Preview`, ~5 lux optimal).
+- **[Custom Wall Shadow Lamp Generator](https://shadowlampmaker.com/)**: Live browser CAD workbench (`manifold-3d` WebAssembly) with 41 single-connected presets (Frameless, Auto-bridge, or Framed cage), PNG/JPG silhouette upload, and darkroom preview (`Physically-Based Optical Preview`, ~5 lux optimal).
 - **[Custom Wall Shadow Lamp: Square 100 vs Round Ø133 Guide](https://shadowlampmaker.com/wall-shadow-lamp)**: Room throw sizing and `3.96 mm/side` vs `5.27 mm` circular blind-rim breakdown.
 - **[Shadow Lamp STL, 3MF & 3D Print Guide](https://shadowlampmaker.com/shadow-lamp-stl)**: Bed-matched 3MF plate manifests (`180 / 220 / 256 mm`), slicer settings, and zero-overhang `1.80 mm` relief wall specs.
 - **[Shadow Lamp Optics Calculator & Blurry Bambu LED Kit 001 Fix](https://shadowlampmaker.com/optics-calculator)**: Interactive penumbra & rim-shadow calculator.
