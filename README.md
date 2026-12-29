@@ -71,6 +71,14 @@ Each coupon includes `08_fit_test_coupon` (449 vertices / 910 triangles) and `08
 
 ---
 
+## Complementary Clearance Tools
+
+While the `.3mf` coupons in this repository test wall-shadow-lamp slot, leaf-spring snap, acrylic-tube press-fit, and USB-cord pass fits, general moving-part clearances can be checked separately with an independent tool:
+
+- **[BnB3D Tolerance Test Generator](https://bnb3d.eu/en/tolerance-test-generator)** (`BnB3D.eu`): Browser-based generator for print-in-place rotating-pin clearance plates across `0.05` to `0.8 mm` per-side gaps, exporting printable STL and 3MF files.
+
+---
+
 ## Local Validation
 
 Requires Node.js `>= 18` with zero third-party packages:
